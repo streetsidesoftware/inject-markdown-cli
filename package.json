@@ -40,9 +40,9 @@
     "node": ">=18"
   },
   "dependencies": {
-    "inject-markdown": "^6.3.0"
+    "inject-markdown": "^6.4.0"
   },
   "devDependencies": {
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.3"
   }
 }
